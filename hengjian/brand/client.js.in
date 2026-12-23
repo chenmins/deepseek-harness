@@ -1,0 +1,16 @@
+window.__ModuleLoader__.load({
+  id: 'dsh-hengjian-brand',
+  factory: require => {
+    const { jsx, jsxs } = require('react/jsx-runtime')
+    return {
+      inject: ['slots'],
+      apply(ctx) {
+        const put = (name, fn) => ctx.slots.inject(name, () => ctx.slots.register({ name }, fn))
+        put('sidebar.brand.name', () => '衡鉴专属构建')
+        put('sidebar.brand.mark', SIDEBAR_MARK)
+        put('conversation.hero.brand.mark', HERO_MARK)
+      },
+    }
+  },
+  meta: () => ({}),
+})

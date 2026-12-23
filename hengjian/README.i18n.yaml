@@ -1,0 +1,10 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write hengjian/README.md
+/hengjian-dual-model-desktop-for-windows:
+  en: 6c15fc3c63b3c28c
+  zh: 5f7a6cc5a6b46d7e
+/hengjian-dual-model-desktop-for-windows/package-on-windows-x64:
+  en: 30bb8c1389e945ae
+  zh: dad296b003a164ab

@@ -1,0 +1,42 @@
+- id: ui-settings-general
+  config:
+    welcomeNoticeVersion: 2026-08-13.1
+- id: ui-settings-account
+  disabled: true
+- id: ui-account-notifications
+  disabled: true
+- id: ui-connector-account
+  disabled: true
+- id: agent-default-model
+  config:
+    provider: hengjian
+    model: deepseek-flash
+- id: llm-pi-ai
+  config:
+    providers:
+      hengjian:
+        apiKeyEnv: HENGJIAN_NEW_API_KEY
+        baseURL: https://ai.chenmin.org/v1
+        api: openai-completions
+        models:
+          - id: deepseek-flash
+            input:
+              - text
+              - image
+          - id: Qwen/Qwen3.8-27B
+            input:
+              - text
+              - image
+- id: web
+  config:
+    searchProvider: deepseek-official
+    fetchProvider: http
+- id: web-search-deepseek
+  config:
+    apiKeyEnv: HENGJIAN_NEW_API_KEY
+    baseURL: https://ai.chenmin.org/v1
+    model: deepseek-flash
+    maxUses: 1
+- id: workspace-controller
+  config:
+    documentsDirectory: !!js process.env.USERPROFILE + "/HengjianWorkspace"
